@@ -1,0 +1,51 @@
+company_name,domain,vendor,service_category,processed_in,auth_label,hosting_platform,primary_cloud,dora_label,status,source
+Powr,powr.io,Cloudflare,Cloud and SaaS,Global,Enterprise Companies,,Cloudflare,Global Trust Disclosed,listed,https://www.powr.io/subprocessors
+Figma,figma.com,Cloudflare,Cloud Infrastructure,United States,Enterprise Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://www.figma.com/sub-processors/
+Check Point Software,checkpoint.com,Cloudflare,Cloud Infrastructure,European Union,Enterprise Companies,Apache,Amazon Web Services,EU DORA Critical ICT,listed,https://www.checkpoint.com/sub-processors-list/
+Dashlane,dashlane.com,Cloudflare,Cloud Infrastructure,United States,Enterprise Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.dashlane.com/privacy/subprocessors
+Ecosia,ecosia.org,Cloudflare,Cloud Infrastructure,Global,Enterprise Companies,OpenResty,Amazon Web Services,EU DORA Critical ICT,listed,https://trust.ecosia.org/subprocessors
+You.com,you.com,Cloudflare,Cloud Infrastructure,United States,Enterprise Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://trust.you.com/subprocessors
+Podium,podium.com,Cloudflare,Cloud Infrastructure,Global,Enterprise Companies,Cloudflare,Amazon Web Services,EU DORA Critical ICT,listed,https://trust.podium.com/subprocessors
+Givebutter,givebutter.com,Cloudflare,Cloud Infrastructure,Global,Enterprise Companies,Cloudflare,Amazon Web Services,EU DORA Critical ICT,listed,https://trust.givebutter.com/subprocessors
+manus.ai,manus.im,Cloudflare,Cloud Infrastructure,United States,Enterprise Companies,Vercel,Amazon Web Services,Global Trust Disclosed,listed,https://trust.manus.im/subprocessors
+InfluxData,influxdata.com,Cloudflare,Cloud Infrastructure,United States,Enterprise Companies,Cloudflare,Microsoft Azure,Global Trust Disclosed,listed,https://www.influxdata.com/legal/influxdata-subprocessors/
+Retool,retool.com,Cloudflare,Cloud Infrastructure,United States,Enterprise Companies,Vercel,Amazon Web Services,Global Trust Disclosed,listed,https://docs.retool.com/legal/subprocessors
+Localizejs,localizejs.com,Cloudflare,Cloud Infrastructure,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://localizejs.com/legal/service-providers
+Echidna Systems,fhir.org,Cloudflare,Cloud Infrastructure,Global,High Authority Companies,Caddy,Cloudflare,EU DORA Critical ICT,listed,https://echidna.fhir.org/subprocessors/
+Scribehow,scribehow.com,Cloudflare,Cloud Infrastructure,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://trust.scribehow.com/subprocessors
+Influencity,influencity.com,Cloudflare,Cloud Infrastructure,Global,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Critical ICT,listed,https://influencity.com/legal/sub-processors-list/
+CloudTalk,cloudtalk.io,Cloudflare,Cloud Infrastructure,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.cloudtalk.io/sub-processors/
+Hume AI,hume.ai,Cloudflare,Cloud Infrastructure,Global,High Authority Companies,Vercel,Google Cloud,EU DORA Critical ICT,listed,https://trust.hume.ai/subprocessors
+Alohi,alohi.com,Cloudflare,Cloud Infrastructure,Global,High Authority Companies,Cloudflare,Cloudflare,EU DORA Critical ICT,listed,https://www.alohi.com/sub-processors
+Locally,locally.com,Cloudflare,Cloud Infrastructure,United States,High Authority Companies,Nginx,Cloudflare,Global Trust Disclosed,listed,https://www.locally.com/legal/sub-processors/
+Mergify,mergify.com,Cloudflare,Cloud Infrastructure,United States,High Authority Companies,OpenResty,Google Cloud,Global Trust Disclosed,listed,https://trust.mergify.com/subprocessors
+AccessLint,accesslint.com,Cloudflare,Cloud Infrastructure,Global,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Critical ICT,listed,https://www.accesslint.com/subprocessors/
+Nowledge Mem,nowledge.co,Cloudflare,Cloud Infrastructure,Global,High Authority Companies,Vercel,Google Cloud,EU DORA Critical ICT,listed,https://mem.nowledge.co/legal/subprocessors
+Pandectes GDPR Compliance,pandectes.io,Cloudflare,Cloud Infrastructure,Global,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Critical ICT,listed,https://pandectes.io/sub-processors-list/
+SalesBlink,salesblink.io,Cloudflare,Cloud Infrastructure,Global,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Critical ICT,listed,https://salesblink.io/sub-processors
+Getfastr,getfastr.com,Cloudflare,Cloud Infrastructure,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://getfastr.com/subprocessors
+PlaybookUX,playbookux.com,Cloudflare,Cloud Infrastructure,Global,High Authority Companies,Apache,Amazon Web Services,EU DORA Critical ICT,listed,https://www.playbookux.com/data-subprocessors/
+Teamexos,teamexos.com,Cloudflare,Cloud Infrastructure,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.teamexos.com/legal/subprocessors
+Capturely,capturely.com,Cloudflare,Cloud Infrastructure,United States,High Authority Companies,Cloudflare,Google Cloud,Global Trust Disclosed,listed,https://capturely.com/subprocessors/
+Kamsa,kamsa.co,Cloudflare,Cloud Infrastructure,Global,High Authority Companies,Nginx,Amazon Web Services,EU DORA Critical ICT,listed,https://www.kamsa.co/subprocessors/
+VideoGen,videogen.io,Cloudflare,Cloud Infrastructure,Global,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Critical ICT,listed,https://videogen.io/subprocessors
+PromptDen,promptden.com,Cloudflare,Cloud Infrastructure,Global,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Critical ICT,listed,https://promptden.com/policy/subprocessors
+SourceGeek,sourcegeek.com,Cloudflare,Cloud Infrastructure,Database and file storage in Western Europe (EU); other services in Cloudflare's,High Authority Companies,Cloudflare,Cloudflare,EU DORA Critical ICT,listed,https://www.sourcegeek.com/en/sub-processors
+YAKKL,yakkl.com,Cloudflare,Cloud Infrastructure,Global,High Authority Companies,Cloudflare,Cloudflare,EU DORA Critical ICT,listed,https://meridian.yakkl.com/legal/subprocessors
+SailPoint,sailpoint.com,Cloudflare,Cloud Infrastructure,Same location that customer selects for hosting,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Critical ICT,listed,https://www.sailpoint.com/legal/sub-processors
+Text,text.com,Cloudflare,Cloud Infrastructure,United States,High Authority Companies,Netlify,Amazon Web Services,Global Trust Disclosed,listed,https://trust.text.com/subprocessors
+EmailOctopus,emailoctopus.com,Cloudflare,Cloud Infrastructure,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://emailoctopus.com/legal/subprocessors
+Umami,umami.is,Cloudflare,Cloud Infrastructure,Global,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Critical ICT,listed,https://umami.is/subprocessors
+Uncanny Automator,automatorplugin.com,Cloudflare,Cloud Infrastructure,Global,High Authority Companies,Nginx,Amazon Web Services,EU DORA Critical ICT,listed,https://automatorplugin.com/subprocessors/
+YourGPT,yourgpt.ai,Cloudflare,Cloud Infrastructure,Global,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Critical ICT,listed,https://docs.yourgpt.ai/chatbot/subprocessors
+Mailercloud,mailercloud.com,Cloudflare,Cloud Infrastructure,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.mailercloud.com/legal/subprocessors/
+"Passpack, Inc.",passpack.com,Cloudflare,Cloud Infrastructure,Global,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Critical ICT,listed,https://trust.passpack.com/subprocessors
+Partnero,partnero.com,Cloudflare,Cloud Infrastructure,United States,High Authority Companies,Nginx,Cloudflare,Global Trust Disclosed,listed,https://www.partnero.com/legal/subprocessors
+ZAGENO,zageno.com,Cloudflare,Cloud Infrastructure,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://go.zageno.com/legal/sub-processors
+Fundraise Up,fundraiseup.com,Cloudflare,Cloud Infrastructure,Global,Established Companies,Cloudflare,Amazon Web Services,EU DORA Critical ICT,listed,https://fundraiseup.com/subprocessors/
+01 Digital,01-digital.com,Cloudflare,Cloud Infrastructure,Global,Verified Companies,,Cloudflare,EU DORA Critical ICT,listed,https://alfred.01-digital.com/legal/subprocessors
+Able Care,able-care.co,Cloudflare,Cloud Infrastructure,Global,Verified Companies,,Google Cloud,EU DORA Critical ICT,listed,https://able-care.co/sub-processors
+Adwix Atlas,adwixatlas.com,Cloudflare,Cloud Infrastructure,Global,Verified Companies,,Cloudflare,EU DORA Critical ICT,listed,https://adwixatlas.com/sub-processors
+AgileCase,agilecase.com,Cloudflare,Cloud Infrastructure,United States,Verified Companies,,Amazon Web Services,Global Trust Disclosed,listed,https://agilecase.com/sub-processors/
+Alchemy Astrology,alchemy-astrology.com,Cloudflare,Cloud Infrastructure,United States,Verified Companies,,Cloudflare,Global Trust Disclosed,listed,https://alchemy-astrology.com/subprocessors
+Algebro,algebro.ai,Cloudflare,Cloud Infrastructure,Global,Verified Companies,,Cloudflare,EU DORA Critical ICT,listed,https://algebro.ai/subprocessors
